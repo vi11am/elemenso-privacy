@@ -1,8 +1,8 @@
-# Privacy Policy for EleMental-WmHoff
+# Privacy Policy for EleMental-Contrast
 
 **Last updated: February 22, 2026**
 
-EleMental-WmHoff ("the App") is a cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
+EleMental-Contrast ("the App") is a cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
 
 ---
 
@@ -74,4 +74,4 @@ If you have questions about this privacy policy or want to request deletion of a
 
 ---
 
-*EleMental-WmHoff does not collect or transmit your personal data. Your health data stays on your device.*
+*EleMental-Contrast does not collect or transmit your personal data. Your health data stays on your device.*
