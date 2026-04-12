@@ -1,8 +1,8 @@
 # Privacy Policy for EleMental-Contrast
 
-**Last updated: February 22, 2026**
+**Last updated: May 1, 2026**
 
-EleMental-Contrast ("the App") is a cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
+EleMental-Contrast ("the App") is a hot, cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
 
 ---
 
@@ -70,7 +70,7 @@ If this policy changes, the updated version will be posted here with a new "Last
 
 If you have questions about this privacy policy or want to request deletion of any locally stored data, contact:
 
-**Email:** vi11am@mac.com
+**Email:** elementalc@vi11am.com
 
 ---
 
