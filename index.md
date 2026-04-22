@@ -1,8 +1,8 @@
-# Privacy Policy for EleMental-Contrast
+# Privacy Policy for EleMenso
 
 **Last updated: May 1, 2026**
 
-EleMental-Contrast ("the App") is a hot, cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
+EleMenso ("the App") is a hot, cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
 
 ---
 
@@ -74,4 +74,4 @@ If you have questions about this privacy policy or want to request deletion of a
 
 ---
 
-*EleMental-Contrast does not collect or transmit your personal data. Your health data stays on your device.*
+*EleMenso does not collect or transmit your personal data. Your health data stays on your device.*
