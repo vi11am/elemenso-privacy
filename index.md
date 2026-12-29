@@ -1,77 +1,73 @@
-# Privacy Policy for EleMenso
+# Baylor Software — Universal Privacy Policy
 
-**Last updated: May 1, 2026**
+**Last updated: December 29, 2026**
 
-EleMenso ("the App") is a hot, cold exposure tracking app for iPhone and Apple Watch. This policy explains what data is collected, how it is used, and your rights.
+This policy covers Baylor Software applications and our public software and support pages. It describes our common practices and the data used by individual apps. Each app's section applies to that app, not to every application. We update this single policy when a new application or feature changes the way we handle information.
 
----
+[Software directory](https://vi11am.github.io/baylor-software/) · [Support](https://vi11am.github.io/baylor-software/support.html)
 
-## What Data We Collect
+## 1. Common principles
 
-### Health Data
-The App reads and writes health data through Apple HealthKit, including:
-- Heart rate during cold exposure sessions
-- Workout sessions (duration, type, intensity)
-- Any health metrics you choose to log during a session
+We aim to keep information on your own devices whenever the app's features permit. Information is used to provide the features you choose. We do not use health data for advertising or sell personal information. We do not use information from one Baylor Software app to target advertising to you in another app.
 
-This data is stored on your device and in your personal iCloud Health account. It is never transmitted to our servers or shared with third parties.
+Our apps may have different permissions, local storage and service requirements. The applicable section below explains the data that app handles, why it handles it, and your choices. Information about future applications will be added before they are released. A product listing does not mean a product is available in the App Store.
 
-### Location
-The App requests access to your precise location when you log an outdoor plunge. Location is used solely to:
-- Fetch current weather conditions via Apple WeatherKit
-- Display a map of your plunge location within the session log
+## 2. EleMenso — health and fitness
 
-Location data is stored only on your device. It is not linked to your identity and is never shared with third parties.
+EleMenso is a hot and cold exposure tracking application for iPhone and Apple Watch.
 
-### Usage Data
-The App stores a small onboarding completion flag using Apple's UserDefaults. No analytics, crash reporting, or usage tracking is enabled.
+- **Health and session information.** With your permission, EleMenso reads and writes applicable records through Apple HealthKit. These include workout records and heart rate. The app may also read heart-rate variability, resting heart rate, oxygen saturation, respiratory rate, sleep and cardio fitness for its dashboard. Sessions may include dates, duration, exposure type, water temperature and depth where available, sauna or contrast information, weather and optional mood ratings. The app uses these records to track sessions and display your personal health and fitness information.
+- **Location and weather.** When you choose an outdoor plunge, the app may request location to obtain weather through Apple's WeatherKit and display a session location. Location used to request weather is processed by Apple. Session data, including location where recorded, stays on your own devices except for applicable Apple services and transfers between paired devices. Baylor Software does not use your location for advertising.
+- **Storage and transfers.** Session records and preferences are stored locally; WatchConnectivity transfers session records between paired Apple devices. Health data is managed by Apple Health and may sync using your own Apple settings. Baylor Software does not operate a server that receives your health, location or session history. The app does not use advertising or tracking SDKs.
+- **Your choices.** You can change Health and location permissions in your device settings and the Health app. Delete individual sessions using available app controls and manage Health records separately in Apple Health. Uninstalling the app does not necessarily remove records in Apple Health or copies in your backups. We cannot remotely delete local records that we do not hold.
 
----
+Apple services are governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). EleMenso is not directed at children under 13. We do not knowingly collect personal data from children through EleMenso.
 
-## What We Do NOT Collect
+[EleMenso support](https://vi11am.github.io/baylor-software/apps/elemenso/support.html)
 
-- We do not collect your name, email, or any account information
-- We do not use advertising or tracking SDKs
-- We do not sell, share, or transmit any data to third parties
-- We do not track you across apps or websites
+## 3. Offline puzzle games
 
----
+The following puzzle applications use on-device gameplay and storage. They do not require an online account or use third-party advertising, analytics or tracking SDKs. Gameplay data is not transmitted to Baylor Software. Purchases, if offered, are managed by Apple.
 
-## Data Storage
+| Application | Information processed locally | Purpose |
+| --- | --- | --- |
+| Four Fours | Puzzle progress, daily streak, statistics, difficulty and preferences | Save and resume your game, show progress and personalize gameplay |
+| Wordbumble | Puzzle progress, daily streak, statistics, hints and preferences | Save and resume your game, show progress and provide hints |
+| Numble | Saved puzzles, progress, streaks, statistics, tutorial state and preferences | Save and resume your game, show progress and configure gameplay |
+| Jottle (previously VViT) | Games, notebook marks, streaks, statistics and settings | Save your games and deductions, show progress |
 
-All data (sessions, health records, location logs) is stored locally on your device and optionally synced through your personal iCloud account under Apple's control. We have no access to this data.
+If an app offers a share option, you choose which result to share and which destination receives it. The recipient or service controls its own copy. We do not receive your shared result merely because you use a system share sheet.
 
----
+Local gameplay records remain on your device until you remove them using available in-app controls or delete the app. Device backups may retain copies under your control. We do not receive personal data from gameplay, including from children; a parent or guardian may contact us regarding any support correspondence.
 
-## Apple Services Used
+Game support: [Four Fours](https://vi11am.github.io/baylor-software/apps/four-fours/support.html) · [Wordbumble](https://vi11am.github.io/baylor-software/apps/wordbumble/support.html) · [Numble](https://vi11am.github.io/baylor-software/apps/numble/support.html) · [Jottle](https://vi11am.github.io/baylor-software/apps/jottle/support.html)
 
-The App uses the following Apple frameworks that have their own privacy practices:
-- **HealthKit** — Apple Health data sync
-- **WeatherKit** — Weather data for outdoor sessions
-- **WatchConnectivity** — Syncing sessions between iPhone and Apple Watch
+## 4. Purchases and platform services
 
-These services are governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+If an app offers a paid feature, Apple processes the payment under its own terms and privacy policy. The app may receive purchase entitlement and transaction information to activate or restore features. Baylor Software does not receive your payment card details. Apple may provide developer sales and usage reports. Apple controls the privacy practices of its platform services, including HealthKit, WeatherKit and App Store payments.
 
----
+Manage purchases in your Apple Account. Requests for refunds go through [Apple](https://reportaproblem.apple.com/).
 
-## Children's Privacy
+## 5. Customer support and public website
 
-The App is not directed at children under 13 and does not knowingly collect data from children.
+If you choose to email us, we receive your address, your message and any attachments you send. We use this information to respond, troubleshoot and resolve your request. We retain it as needed for that purpose and applicable legal obligations. Please do not send passwords, payment card details, precise location or health records in support requests.
 
----
+Our static public information pages are hosted by GitHub Pages. They do not contain application-controlled tracking cookies, analytics scripts, advertising scripts or contact forms. GitHub may process routine web access information to operate and protect the hosting service. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-## Changes to This Policy
+## 6. Privacy choices, retention and deletion
 
-If this policy changes, the updated version will be posted here with a new "Last updated" date. Continued use of the App after changes constitutes acceptance.
+Manage application permissions in your device settings. Remove local data using app controls where available, or delete the app; manage Apple Health and backup copies separately. Withdrawing permissions may prevent a feature from working. You can contact Baylor Software to request deletion of information we hold, including support correspondence, subject to legally required retention. We cannot access or remotely erase data that exists solely on your device or in your personal Apple backups.
 
----
+If an additional application is introduced with new data collection, third-party services, advertising, camera or location features, account creation or other different data practices, its specific disclosure and choices will be added here before release. Any applicable app privacy labels will be maintained separately in App Store Connect.
 
-## Contact
+## 7. Contact and policy changes
 
-If you have questions about this privacy policy or want to request deletion of any locally stored data, contact:
+For privacy requests, questions, or product support, contact Baylor Software at **[elementalc@vi11am.com](mailto:elementalc@vi11am.com)**.
 
-**Email:** elementalc@vi11am.com
+[Support directory](https://vi11am.github.io/baylor-software/support.html)
+
+When practices change, we will update this policy and its effective date. Additional notice or consent will be provided where required.
 
 ---
 
-*EleMenso does not collect or transmit your personal data. Your health data stays on your device.*
+*Baylor Software — one privacy policy for all associated applications.*
